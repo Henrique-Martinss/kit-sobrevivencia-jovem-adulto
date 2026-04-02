@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavanderia Descomplicada — Kit de Sobrevivência</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">🛟 Kit de Sobrevivência</a>
+      <nav class="nav">
+        <a href="culinaria.html" class="nav-link">Culinária</a>
+        <a href="manutencao.html" class="nav-link">Manutenção</a>
+        <a href="lavanderia.html" class="nav-link">Lavanderia</a>
+        <a href="burocracia.html" class="nav-link">Burocracia</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-toggle-icon" id="themeIcon">🌙</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="culinaria.html" class="mobile-menu-link">🍳 Culinária</a>
+    <a href="manutencao.html" class="mobile-menu-link">🔧 Manutenção</a>
+    <a href="lavanderia.html" class="mobile-menu-link">👕 Lavanderia</a>
+    <a href="burocracia.html" class="mobile-menu-link">📄 Burocracia</a>
+  </div>
+
+  <!-- CABEÇALHO DA PÁGINA -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-header-icon">👕</div>
+      <h1 class="page-header-title">Lavanderia Descomplicada</h1>
+      <p class="page-header-desc">Pare de encolher camisetas e transformar roupas brancas em rosa.</p>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section class="page-content">
+    <div class="container">
+      <a href="../index.html" class="back-link">← Voltar ao Kit</a>
+
+      <!-- DICA 1 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 01</span>
+        <h2 class="dica-titulo">Separar as roupas (sim, é obrigatório)</h2>
+        <p class="dica-texto">
+          "Ah, mas é só roupa, joga tudo junto." Não. Essa frase é responsável por
+          90% das tragédias de lavanderia no Brasil. Separar as roupas não é frescura,
+          é sobrevivência. Uma meia vermelha no meio das brancas e pronto: guarda-roupa
+          inteiro cor-de-rosa.
+        </p>
+        <ol class="dica-passos">
+          <li>Separe em 3 grupos: roupas claras, roupas escuras e roupas coloridas.</li>
+          <li>Roupas delicadas (lingerie, seda, lã) vão separadas — de preferência em saquinho.</li>
+          <li>Jeans pesado lava com jeans. Ele desbota e pode danificar tecidos leves.</li>
+          <li>Toalhas e lençóis lavam juntos, separados das roupas do dia a dia.</li>
+          <li>Na dúvida sobre uma peça nova: lave sozinha na primeira vez para testar se desbota.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Roupa nova de cor forte (vermelho, preto, azul marinho) quase sempre desbota na primeira lavagem. Lave
+          separada!
+        </div>
+      </div>
+
+      <!-- DICA 2 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 02</span>
+        <h2 class="dica-titulo">Decifrando as etiquetas (os hieróglifos da roupa)</h2>
+        <p class="dica-texto">
+          Aqueles símbolos na etiqueta da roupa parecem escritos em outro idioma,
+          mas na verdade são bem lógicos. Conhecer os principais já te salva de
+          muita roupa destruída. Aqui vão os mais importantes:
+        </p>
+        <ol class="dica-passos">
+          <li>🔵 Bacia com água = pode lavar com água. O número dentro indica a temperatura máxima.</li>
+          <li>🔺 Triângulo = pode usar alvejante. Triângulo com X = NÃO use alvejante.</li>
+          <li>⬜ Quadrado = instruções de secagem. Círculo dentro = pode usar secadora.</li>
+          <li>🔥 Ferro de passar = pode passar. Os pontinhos indicam a temperatura (1 = baixa, 3 = alta).</li>
+          <li>⭕ Círculo = lavagem a seco. Se tiver X, não leve à lavanderia a seco.</li>
+          <li>❌ Qualquer símbolo com um X = NÃO faça isso. Simples assim.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Se a etiqueta diz "lavar à mão", não jogue na máquina no modo pesado. Respeite a etiqueta ou perca a roupa.
+        </div>
+      </div>
+
+      <!-- DICA 3 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 03</span>
+        <h2 class="dica-titulo">Tirar manchas comuns (guia de emergência)</h2>
+        <p class="dica-texto">
+          Derramou café na camisa branca? Ketchup no jeans? Calma. A regra número um
+          é: quanto mais rápido agir, maior a chance de salvar a peça. E a regra número
+          dois: NUNCA esfregue a mancha com força — isso só espalha.
+        </p>
+        <ol class="dica-passos">
+          <li>Café ou chá: aplique água fria imediatamente e depois lave com sabão neutro.</li>
+          <li>Gordura/óleo: cubra com talco ou maisena, espere 30 min e escove suavemente.</li>
+          <li>Sangue: SEMPRE água fria (água quente cozinha a proteína e fixa a mancha).</li>
+          <li>Caneta: aplique álcool com um algodão, dando batidinhas leves.</li>
+          <li>Suor amarelado: misture bicarbonato com água, faça uma pasta e aplique antes de lavar.</li>
+          <li>Regra geral: trate a mancha ANTES de colocar na máquina. A máquina não faz milagre.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Nunca coloque a roupa manchada na secadora antes de remover a mancha. O calor fixa a mancha
+          permanentemente.
+        </div>
+      </div>
+
+      <!-- DICA 4 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 04</span>
+        <h2 class="dica-titulo">Passar roupa sem sofrimento</h2>
+        <p class="dica-texto">
+          Passar roupa é chato? É. Mas aparecer no trabalho com a camisa toda amassada
+          é pior. A boa notícia é que com a técnica certa, você resolve em poucos minutos.
+          E tem um truque pra quem odeia ferro de passar no final.
+        </p>
+        <ol class="dica-passos">
+          <li>Passe sempre com a roupa levemente úmida (borrife água se já secou).</li>
+          <li>Comece pelas partes menores (gola, mangas, punhos) e termine no corpo.</li>
+          <li>Use a temperatura certa: algodão aguenta calor alto, sintético precisa de calor baixo.</li>
+          <li>Passe sempre em movimentos retos, não circulares.</li>
+          <li>Pendure a roupa imediatamente depois de passar para não amassar de novo.</li>
+          <li>TRUQUE: pendure a roupa no banheiro durante um banho quente. O vapor desamassa sozinho!</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Nunca passe ferro diretamente sobre estampas ou tecidos sintéticos. Use um pano fino por cima como
+          proteção.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Feito com ☕ e um pouco de desespero por <strong>Henrique Martins</strong></p>
+      <p class="footer-sub">Projeto Baby Dev — 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

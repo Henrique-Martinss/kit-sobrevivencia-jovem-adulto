@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manutenção Básica — Kit de Sobrevivência</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">🛟 Kit de Sobrevivência</a>
+      <nav class="nav">
+        <a href="culinaria.html" class="nav-link">Culinária</a>
+        <a href="manutencao.html" class="nav-link">Manutenção</a>
+        <a href="lavanderia.html" class="nav-link">Lavanderia</a>
+        <a href="burocracia.html" class="nav-link">Burocracia</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-toggle-icon" id="themeIcon">🌙</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="culinaria.html" class="mobile-menu-link">🍳 Culinária</a>
+    <a href="manutencao.html" class="mobile-menu-link">🔧 Manutenção</a>
+    <a href="lavanderia.html" class="mobile-menu-link">👕 Lavanderia</a>
+    <a href="burocracia.html" class="mobile-menu-link">📄 Burocracia</a>
+  </div>
+
+  <!-- CABEÇALHO DA PÁGINA -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-header-icon">🔧</div>
+      <h1 class="page-header-title">Manutenção Básica</h1>
+      <p class="page-header-desc">Resolva os pepinos do dia a dia sem precisar ligar pro seu pai (ou pro síndico).</p>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section class="page-content">
+    <div class="container">
+      <a href="../index.html" class="back-link">← Voltar ao Kit</a>
+
+      <!-- DICA 1 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 01</span>
+        <h2 class="dica-titulo">Trocar a resistência do chuveiro</h2>
+        <p class="dica-texto">
+          Água fria no inverno é uma das piores experiências da vida adulta.
+          A boa notícia é que trocar a resistência do chuveiro é mais fácil do que parece
+          e custa menos de R$15. A má notícia: se você não desligar o disjuntor,
+          vai ter uma experiência eletrizante (literalmente).
+        </p>
+        <ol class="dica-passos">
+          <li>DESLIGUE O DISJUNTOR do chuveiro no quadro de luz. Teste se realmente desligou.</li>
+          <li>Feche o registro de água ou a torneira geral.</li>
+          <li>Desenrosque a capa do chuveiro (a parte de baixo por onde sai a água).</li>
+          <li>Desconecte os fios da resistência antiga (anote ou tire foto de como estavam).</li>
+          <li>Retire a resistência queimada e coloque a nova (do mesmo modelo!).</li>
+          <li>Reconecte os fios exatamente como estavam antes.</li>
+          <li>Rosqueie a capa de volta, abra a água e só depois religue o disjuntor.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ PERIGO DE VIDA: Sempre desligue o disjuntor ANTES de mexer no chuveiro. Água + eletricidade = hospital.
+        </div>
+      </div>
+
+      <!-- DICA 2 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 02</span>
+        <h2 class="dica-titulo">Desentupir a pia da cozinha</h2>
+        <p class="dica-texto">
+          A pia entupiu e a água não desce mais? Antes de gastar dinheiro com encanador,
+          tente essas soluções caseiras. Na maioria das vezes, o problema é gordura acumulada
+          misturada com restos de comida.
+        </p>
+        <ol class="dica-passos">
+          <li>Ferva 1 litro de água e despeje diretamente no ralo (dissolve gordura).</li>
+          <li>Se não resolver: coloque 4 colheres de bicarbonato de sódio no ralo.</li>
+          <li>Despeje 1/2 xícara de vinagre branco por cima. Vai borbulhar — é normal!</li>
+          <li>Tampe o ralo e espere 30 minutos.</li>
+          <li>Despeje mais água fervente para empurrar a sujeira.</li>
+          <li>Se ainda não resolveu, use um desentupidor de borracha (aquele com ventosa).</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Nunca misture produtos químicos diferentes (tipo soda cáustica com outros produtos). A reação pode ser
+          tóxica.
+        </div>
+      </div>
+
+      <!-- DICA 3 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 03</span>
+        <h2 class="dica-titulo">Consertar uma torneira pingando</h2>
+        <p class="dica-texto">
+          Aquele "plic... plic... plic..." de madrugada não é só irritante — é dinheiro
+          escorrendo pelo ralo. Uma torneira pingando pode desperdiçar mais de 40 litros
+          de água por dia. O problema quase sempre é uma peça chamada "vedante" ou "reparo".
+        </p>
+        <ol class="dica-passos">
+          <li>Feche o registro de água que alimenta aquela torneira.</li>
+          <li>Abra a torneira para aliviar a pressão restante.</li>
+          <li>Desrosqueie a parte superior da torneira (geralmente com a mão ou um alicate).</li>
+          <li>Retire o reparo antigo (uma borrachinha preta no fundo).</li>
+          <li>Leve o reparo velho à loja de materiais para comprar um igual.</li>
+          <li>Encaixe o novo, monte tudo de volta e abra o registro.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Sempre feche o registro ANTES de desmontar qualquer coisa. Caso contrário, prepare-se para um banho
+          surpresa.
+        </div>
+      </div>
+
+      <!-- DICA 4 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 04</span>
+        <h2 class="dica-titulo">Trocar uma tomada queimada</h2>
+        <p class="dica-texto">
+          Tomada escurecida, com cheiro de queimado ou que não funciona mais?
+          Trocar é simples, mas exige cuidado redobrado com a eletricidade.
+          Se não se sentir seguro, chame um eletricista — não tem vergonha nisso.
+        </p>
+        <ol class="dica-passos">
+          <li>DESLIGUE O DISJUNTOR GERAL da casa. Confirme com um aparelho ou carregador.</li>
+          <li>Remova o espelho (tampa) da tomada com uma chave de fenda.</li>
+          <li>Desparafuse os fios da tomada antiga (geralmente 2 ou 3 fios).</li>
+          <li>Tire foto da posição dos fios antes de desconectar!</li>
+          <li>Conecte os fios na tomada nova seguindo as mesmas posições.</li>
+          <li>Parafuse a tomada nova na caixa e recoloque o espelho.</li>
+          <li>Religue o disjuntor e teste com um carregador de celular.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Se a tomada tiver 3 fios e você não sabe qual é o terra, chame um profissional. Segurança primeiro!
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Feito com ☕ e um pouco de desespero por <strong>Henrique Martins</strong></p>
+      <p class="footer-sub">Projeto Baby Dev — 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

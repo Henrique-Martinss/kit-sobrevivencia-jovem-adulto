@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kit de Sobrevivência do Jovem Adulto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" type="image/x-icon" href="fogueira.png">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        🛟 Kit de Sobrevivência
+      </a>
+
+      <nav class="nav">
+        <a href="culinaria.html" class="nav-link">Culinária</a>
+        <a href="manutencao.html" class="nav-link">Manutenção</a>
+        <a href="lavanderia.html" class="nav-link">Lavanderia</a>
+        <a href="burocracia.html" class="nav-link">Burocracia</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-toggle-icon" id="themeIcon">🔅</span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="culinaria.html" class="mobile-menu-link">🍳 Culinária</a>
+    <a href="manutencao.html" class="mobile-menu-link">🔧 Manutenção</a>
+    <a href="lavanderia.html" class="mobile-menu-link">👕 Lavanderia</a>
+    <a href="burocracia.html" class="mobile-menu-link">📄 Burocracia</a>
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-badge">Guia Prático & Divertido</span>
+      <h1 class="hero-title">
+        Tudo que a escola <span class="highlight">nunca te ensinou</span> sobre a vida adulta
+      </h1>
+      <p class="hero-subtitle">
+        De cozinhar arroz sem queimar a panela até entender o que é IPTU.
+        Um manual honesto para sobreviver no mundo real.
+      </p>
+      <a href="#categorias" class="hero-btn">Explorar o Kit ↓</a>
+    </div>
+  </section>
+
+  <section class="categorias" id="categorias">
+    <div class="container">
+      <h2 class="section-title">Escolha sua missão de sobrevivência</h2>
+      <p class="section-subtitle">Cada categoria é um passo a mais para não depender de ninguém (ou quase).</p>
+
+      <div class="cards-grid">
+        <a href="culinaria.html" class="card">
+          <div class="card-icon">🍳</div>
+          <h3 class="card-title">Culinária de Sobrevivência</h3>
+          <p class="card-desc">Aprenda a fazer o básico sem colocar fogo na cozinha. Do arroz soltinho ao ovo perfeito.
+          </p>
+          <span class="card-link">Ver dicas →</span>
+        </a>
+
+        <a href="manutencao.html" class="card">
+          <div class="card-icon">🔧</div>
+          <h3 class="card-title">Manutenção Básica</h3>
+          <p class="card-desc">Chuveiro frio? Pia entupida? Calma, respira. A gente te ensina a resolver sem chamar o
+            pai.</p>
+          <span class="card-link">Ver dicas →</span>
+        </a>
+
+        <a href="lavanderia.html" class="card">
+          <div class="card-icon">👕</div>
+          <h3 class="card-title">Lavanderia Descomplicada</h3>
+          <p class="card-desc">Decifre os hieróglifos das etiquetas e pare de encolher suas roupas favoritas.</p>
+          <span class="card-link">Ver dicas →</span>
+        </a>
+
+        <a href="burocracia.html" class="card">
+          <div class="card-icon">📄</div>
+          <h3 class="card-title">Burocracia Traduzida</h3>
+          <p class="card-desc">IPTU, IR, INSS... Parece sopa de letrinhas, mas a gente traduz tudo pra linguagem humana.
+          </p>
+          <span class="card-link">Ver dicas →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre">
+    <div class="container">
+      <div class="sobre-content">
+        <h2 class="section-title">Por que esse kit existe?</h2>
+        <p class="sobre-text">
+          Porque a gente passa anos aprendendo fórmulas de Bhaskara, mas ninguém ensina
+          como trocar um chuveiro ou o que fazer quando a roupa branca sai rosa da máquina.
+        </p>
+        <p class="sobre-text">
+          Esse projeto foi criado para ser o manual que todo jovem adulto queria ter recebido
+          junto com as chaves do primeiro apartamento. Sem enrolação, sem linguagem complicada.
+          Só o essencial para você sobreviver (e talvez até viver bem).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Feito com ☕ e um pouco de desespero por <strong>Henrique Martins</strong>
+      </p>
+      <p class="footer-sub">
+        Projeto Baby Dev — 2026
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

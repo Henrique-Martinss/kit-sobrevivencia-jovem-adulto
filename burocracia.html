@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burocracia Traduzida — Kit de Sobrevivência</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">🛟 Kit de Sobrevivência</a>
+      <nav class="nav">
+        <a href="culinaria.html" class="nav-link">Culinária</a>
+        <a href="manutencao.html" class="nav-link">Manutenção</a>
+        <a href="lavanderia.html" class="nav-link">Lavanderia</a>
+        <a href="burocracia.html" class="nav-link">Burocracia</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <span class="theme-toggle-icon" id="themeIcon">🌙</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="culinaria.html" class="mobile-menu-link">🍳 Culinária</a>
+    <a href="manutencao.html" class="mobile-menu-link">🔧 Manutenção</a>
+    <a href="lavanderia.html" class="mobile-menu-link">👕 Lavanderia</a>
+    <a href="burocracia.html" class="mobile-menu-link">📄 Burocracia</a>
+  </div>
+
+  <!-- CABEÇALHO DA PÁGINA -->
+  <section class="page-header">
+    <div class="container">
+      <div class="page-header-icon">📄</div>
+      <h1 class="page-header-title">Burocracia Traduzida</h1>
+      <p class="page-header-desc">IPTU, IR, INSS... A sopa de letrinhas explicada em linguagem humana.</p>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section class="page-content">
+    <div class="container">
+      <a href="../index.html" class="back-link">← Voltar ao Kit</a>
+
+      <!-- DICA 1 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 01</span>
+        <h2 class="dica-titulo">Imposto de Renda: o que é e por que você precisa declarar</h2>
+        <p class="dica-texto">
+          Todo ano, entre março e maio, o Brasil inteiro entra em pânico com o Imposto de Renda.
+          Mas calma: se você está começando a trabalhar agora, provavelmente nem precisa declarar ainda.
+          O IR é basicamente o governo perguntando: "quanto você ganhou esse ano e quanto já pagou de imposto?"
+        </p>
+        <ol class="dica-passos">
+          <li>Quem ganhou mais de ~R$30.639 no ano (2025) é obrigado a declarar.</li>
+          <li>Se você é CLT, sua empresa já desconta o IR do seu salário todo mês (o famoso "IRRF").</li>
+          <li>Na declaração, você informa tudo: salário, gastos com saúde, educação, etc.</li>
+          <li>Se pagou imposto demais, o governo devolve (restituição). Se pagou de menos, cobra a diferença.</li>
+          <li>Use o programa oficial da Receita Federal — é gratuito e tem versão para celular.</li>
+          <li>Guarde TODOS os comprovantes (informe de rendimentos, recibos médicos, etc.).</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Não declarar quando é obrigado gera multa mínima de R$165,74 e pode bloquear seu CPF. Não vale o risco.
+        </div>
+      </div>
+
+      <!-- DICA 2 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 02</span>
+        <h2 class="dica-titulo">Contas da casa: o que são e quando vencem</h2>
+        <p class="dica-texto">
+          Quando você mora com os pais, as contas simplesmente "se pagam sozinhas".
+          Quando você sai de casa, descobre que existem umas 8 contas diferentes chegando
+          todo mês. Aqui vai o mapa da mina para não se perder:
+        </p>
+        <ol class="dica-passos">
+          <li>Aluguel: geralmente vence no dia 5 ou 10. Atraso gera multa + juros.</li>
+          <li>Condomínio: vem junto ou separado do aluguel. Paga mesmo se não usar a piscina.</li>
+          <li>Luz (energia): vem todo mês. Dica: ar-condicionado e chuveiro elétrico são os vilões.</li>
+          <li>Água: bimestral em muitas cidades (a cada 2 meses). Fique atento ao ciclo.</li>
+          <li>Internet: mensal. Negocie o preço todo ano — operadoras adoram aumentar sem avisar.</li>
+          <li>Gás: se for encanado, vem na conta. Se for botijão, compre quando começar a enfraquecer.</li>
+          <li>IPTU: imposto do imóvel. Pode parcelar em até 10x. Inquilino às vezes paga.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Coloque TODAS as datas de vencimento no calendário do celular com lembrete. Multa por atraso é dinheiro
+          jogado fora.
+        </div>
+      </div>
+
+      <!-- DICA 3 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 03</span>
+        <h2 class="dica-titulo">CPF, RG e os documentos que você precisa ter em dia</h2>
+        <p class="dica-texto">
+          Parece básico, mas muita gente chega na vida adulta sem saber a diferença entre
+          CPF e RG, ou sem ter tirado o título de eleitor. Esses documentos são a sua
+          identidade no mundo burocrático e sem eles você não abre conta, não faz matrícula,
+          não faz nada.
+        </p>
+        <ol class="dica-passos">
+          <li>RG (Identidade): seu documento principal. A nova versão é o CIN (Carteira de Identidade Nacional).</li>
+          <li>CPF: seu número de contribuinte. Hoje já vem no RG, mas guarde o número decorado.</li>
+          <li>Título de Eleitor: obrigatório a partir dos 18 anos. Sem ele, não tira passaporte.</li>
+          <li>Carteira de Trabalho: hoje é digital (app CTPS Digital). Baixe e ative.</li>
+          <li>CNH: não é obrigatória, mas serve como documento de identidade com foto.</li>
+          <li>Comprovante de residência: conta de luz ou água no seu nome. Bancos sempre pedem.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Tire foto de TODOS os seus documentos e guarde na nuvem (Google Drive, iCloud). Se perder o físico, você
+          tem o número.
+        </div>
+      </div>
+
+      <!-- DICA 4 -->
+      <div class="dica fade-in">
+        <span class="dica-numero">Dica 04</span>
+        <h2 class="dica-titulo">Organizando suas finanças (o básico do básico)</h2>
+        <p class="dica-texto">
+          Não precisa ser expert em economia para não terminar o mês no vermelho.
+          A regra mais simples e eficiente que existe é a regra dos 50-30-20.
+          Ela divide seu salário em três partes e funciona para qualquer faixa de renda.
+        </p>
+        <ol class="dica-passos">
+          <li>50% para necessidades: aluguel, comida, transporte, contas fixas.</li>
+          <li>30% para desejos: lazer, streaming, delivery, roupas, saídas.</li>
+          <li>20% para futuro: reserva de emergência, investimentos, dívidas.</li>
+          <li>Anote TUDO que gastar por 1 mês. Você vai se assustar com os gastos invisíveis.</li>
+          <li>Reserva de emergência = 3 a 6 meses do seu custo de vida. Comece com qualquer valor.</li>
+          <li>Fuja de parcelamento longo e cartão de crédito sem controle. Juros no Brasil são absurdos.</li>
+        </ol>
+        <div class="dica-alerta">
+          ⚠️ Se você ganha R$2.000 e gasta R$2.100, o problema não é o salário — é o controle. Comece anotando hoje.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Feito com ☕ e um pouco de desespero por <strong>Henrique Martins</strong></p>
+      <p class="footer-sub">Projeto Baby Dev — 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
